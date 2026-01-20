@@ -1,0 +1,411 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  margin: 0;
+  padding: 0;
+  padding-top: 70px;
+}
+.presentation-container {
+  display: flex;
+  align-items: center; 
+  justify-content: left; 
+  gap: 20px; /* espace entre image et texte */
+  margin: 15px auto;
+}
+
+.photo-profil {
+  border: 3px solid navy;
+}
+
+.presentation-text {
+  max-width: 600px;
+}
+
+header {
+  background: navy;
+  color: white;
+  padding: 15px;
+  text-align: center;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+
+}
+nav ul {
+  list-style: none;
+  padding: 0;
+}
+
+nav ul li {
+  display: inline;
+  margin: 0 10px;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+}
+
+section {
+  margin: 20px;
+  padding: 20px;
+  background: white;
+  border-radius: 8px;
+}
+footer {         
+  text-align: center;       
+  padding: 15px;           
+  margin-top: 20px;        
+  font-size: 14px; 
+  position: relative;         
+}
+figure {
+  display: flex;
+  align-items: center;
+  gap: 15px;        /* espace entre image et texte */
+  margin-bottom: 20px;
+}
+
+figure img {
+  border: 2px solid navy;
+  border-radius: 8px;
+}
+
+figcaption {
+  font-weight: bold;
+  color: #333;
+}
+
+
+
+
+
+
+
+
+
+
+
+.menu a.active {
+  text-decoration: underline;
+}
+
+.container {
+  width: 50%;
+  max-width: 900px;
+  margin: auto;
+}
+
+h2 {
+  text-align: center;
+}
+
+.tab {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: white;
+}
+
+.tab th,
+.tab td {
+  border: 1px solid #ccc;
+  padding: 12px;
+  text-align: left;
+}
+
+.tab th {
+  background-color: #eaeaea;
+}
+
+
+
+footer {
+  background-color: navy;
+  color: white;
+  text-align: center;
+  padding: 20px;
+
+}
+
+
+
+
+
+
+
+
+h1 {
+  text-align: center;
+}
+
+.stage {
+  background-color: #ffffff;
+  padding: 40px;
+  margin-bottom: 50px;
+  border-left: 5px solid #2563eb;
+  box-shadow: 0 10px 6px rgba(0,0,0,0.1);
+}
+
+.stage h3 {
+  margin-top: 0;
+  color: #1e40af;
+}
+
+.stage .info {
+  font-size: 0.99em;
+  color: #555;
+}
+
+
+.stage ul li {
+  margin-bottom: 8px;
+}
+
+
+
+
+
+
+
+
+h1 {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.event {
+  background-color: #ffffff;
+  margin-bottom: 30px;
+  border-radius: 6px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.event-content h3 {
+  color: #1e40af;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+.bloc {
+  background-color: #ffffff;
+  margin-bottom: 25px;
+  border-left: 5px solid #2563eb;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+}
+
+
+
+
+
+
+
+
+
+.question {
+  display: none;
+  background: white;
+  padding: 40px;
+  margin: 20px auto;
+  width: 30%;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+
+}
+#q{
+  font-weight: bold;
+}
+.question.active {
+  display: block;
+}
+
+label {
+  display: block;
+}
+
+#timer {
+  font-weight: bold;
+  color: red;
+  text-align: center;
+}
+ #quizForm{
+  text-align: center;
+
+ }
+button {
+  padding: 10px 20px;
+  margin-top: 15px;
+  background-color: #ccc;
+}
+
+
+#result {
+   margin-top: 30px; 
+   padding: 20px;
+    text-align: center; 
+    max-width: 600px; 
+    margin-left: auto;
+     margin-right: auto;
+      background: #f9f9f9;
+       border-radius: 8px; 
+       box-shadow: 0 4px 8px rgba(0,0,0,0.1); }
+
+
+
+
+
+
+
+
+
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+
+.contact-section {
+  max-width: 600px;
+  margin: 50px auto;
+  padding: 30px;
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.contact-form fieldset {
+  border: none;
+  margin-bottom: 20px;
+}
+
+.contact-form legend {
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.contact-form label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: 500;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 1rem;
+  transition: border 0.3s;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: #004080;
+  outline: none;
+}
+
+/* Bouton */
+.btn-submit {
+  background-color: #004080;
+  color: #fff;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.btn-submit:hover {
+  background-color: #0066cc;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.evaluation-section h1 {
+  text-align: center;
+  color: #0b3d91;
+  margin-bottom: 10px;
+}
+
+.evaluation-section p {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.evaluation-grid {
+   display: flex;
+  gap: 20px;              /* Espace entre les cartes */
+  justify-content: center; 
+}
+
+.evaluation-card {
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  padding: 20px;
+}
+
+
+.evaluation-card h2 {
+  margin-top: 0;
+}
+
+.positive h2 {
+  color: #28a745;
+}
+
+.negative h2 {
+  color: #dc3545;
+}
+
+.improvements h2 {
+  color: #ffc107;
+}
+
+.evaluation-card ul {
+  padding-left: 20px;
+}
+
+footer {
+  background-color: #0b3d91;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 155px;
+  position: relative; 
+}
+
+.footer-content p {
+  margin: 5px 0;
+}

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Contact</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <nav>
+    <ul class="menu">
+      <li><a href="index.html">Accueil</a></li>
+      <li><a href="parcours.html">Parcours</a></li>
+      <li><a href="competences.html">Compétences</a></li>
+      <li><a href="stages.html">Stages</a></li>
+      <li><a href="manifestations.html">Manifestations</a></li>
+      <li><a href="matieres.html">Matières</a></li>
+      <li><a href="quiz.html">Quiz</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+      <li><a href="temoignages.html">Témoignage IIT</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <section class="contact-section">
+    <h2>Contactez-moi</h2>
+    <p>Remplissez le formulaire ci-dessous pour m’envoyer un message. Je vous répondrai dès que possible.</p>
+
+    <form action="mailto:Benhmida_khouloud@hotmail.com" method="post" enctype="text/plain" class="contact-form">
+      <fieldset>
+        <legend>Vos informations</legend>
+
+        <label for="nom">Nom </label>
+        <input type="text" id="nom" name="nom" placeholder="Votre nom complet" required>
+
+        <label for="email">Email </label>
+        <input type="email" id="email" name="email" placeholder="Votre email" required>
+      </fieldset>
+
+      <fieldset>
+        <legend>Message</legend>
+
+        <label for="message">Votre message </label>
+        <textarea id="message" name="message" placeholder="Écrivez votre message ici..." rows="6" required></textarea>
+      </fieldset>
+
+      <button type="submit" class="btn-submit">Envoyer</button>
+    </form>
+  </section>
+</main>
+</body>
+</html>
